@@ -1,0 +1,20 @@
+# Local TEOS plandata (do not commit game/save files)
+/*.dat
+/*_dump.txt
+/game_dump.txt
+/backups/
+
+# Built binaries and MSVC artifacts (build pteos_config.exe locally)
+*.exe
+*.obj
+*.res
+*.pdb
+*.ilk
+*.manifest
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.vs/
+*.user
+*.suo
