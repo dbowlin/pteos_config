@@ -82,6 +82,12 @@ For binary layout, reverse-engineering notes, and GUI internals, see [ARCHITECTU
 
 ---
 
+## Acknowledgments
+
+Planets:TEOS is a classic BBS door game. This tool is an independent utility for sysops maintaining P:TEOS v2.0x+  installations; it is not affiliated with the original authors or publishers.
+
+--- 
+
 ## License
 
 Released under the [MIT License](LICENSE).
